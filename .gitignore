@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+external/
+*.dcm
+*.nii*
+*.env
+.ruff_cache/

@@ -1,0 +1,19 @@
+{
+  "training": 5000,
+  "held_out": 2000,
+  "balanced_accuracy": 0.908,
+  "matrix": [
+    [
+      832,
+      168
+    ],
+    [
+      16,
+      984
+    ]
+  ],
+  "labels": {
+    "0": "Class 0",
+    "1": "Class 1"
+  }
+}

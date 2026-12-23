@@ -1,0 +1,79 @@
+{
+  "training": 7007,
+  "held_out": 2005,
+  "labels": {
+    "0": "actinic keratoses and intraepithelial carcinoma",
+    "1": "basal cell carcinoma",
+    "2": "benign keratosis-like lesions",
+    "3": "dermatofibroma",
+    "4": "melanoma",
+    "5": "melanocytic nevi",
+    "6": "vascular lesions"
+  },
+  "balanced_accuracy": 0.5312,
+  "matrix": [
+    [
+      19,
+      25,
+      4,
+      3,
+      4,
+      9,
+      2
+    ],
+    [
+      5,
+      65,
+      7,
+      2,
+      3,
+      10,
+      11
+    ],
+    [
+      15,
+      30,
+      85,
+      10,
+      18,
+      59,
+      3
+    ],
+    [
+      2,
+      8,
+      0,
+      6,
+      0,
+      6,
+      1
+    ],
+    [
+      10,
+      5,
+      25,
+      3,
+      93,
+      75,
+      12
+    ],
+    [
+      10,
+      35,
+      50,
+      6,
+      78,
+      1125,
+      37
+    ],
+    [
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      26
+    ]
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "training": 4708,
+  "held_out": 624,
+  "labels": {
+    "0": "normal",
+    "1": "pneumonia"
+  },
+  "balanced_accuracy": 0.5021,
+  "matrix": [
+    [
+      1,
+      233
+    ],
+    [
+      0,
+      390
+    ]
+  ]
+}

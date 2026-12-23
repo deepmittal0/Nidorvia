@@ -1,0 +1,16 @@
+{
+  "training": 19514,
+  "held_out": 11844,
+  "balanced_accuracy": 0.8776,
+  "error_auc": 0.56,
+  "matrix": [
+    [
+      9286,
+      1267
+    ],
+    [
+      161,
+      1130
+    ]
+  ]
+}

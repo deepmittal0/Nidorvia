@@ -1,0 +1,9 @@
+{
+  "rows": 110527,
+  "train": 79792,
+  "held_out": 8355,
+  "cutoff": "2016-05-31",
+  "prevalence": 0.0962,
+  "roc_auc": 0.7706,
+  "average_precision": 0.2293
+}

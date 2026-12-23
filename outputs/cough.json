@@ -1,0 +1,33 @@
+{
+  "rows": 968,
+  "groups": 968,
+  "balanced_accuracy": 0.3581,
+  "labels": [
+    0,
+    1,
+    2
+  ],
+  "confusion_matrix": [
+    [
+      713,
+      36,
+      5
+    ],
+    [
+      160,
+      13,
+      5
+    ],
+    [
+      30,
+      4,
+      2
+    ]
+  ],
+  "skipped": 4,
+  "names": [
+    "healthy",
+    "symptomatic",
+    "COVID-19"
+  ]
+}

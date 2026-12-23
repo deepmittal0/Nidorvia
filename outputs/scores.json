@@ -1,0 +1,179 @@
+{
+  "voice": {
+    "rows": 195,
+    "groups": 32,
+    "balanced_accuracy": 0.6261,
+    "labels": [
+      0,
+      1
+    ],
+    "confusion_matrix": [
+      [
+        17,
+        31
+      ],
+      [
+        15,
+        132
+      ]
+    ]
+  },
+  "bensparx": {
+    "rows": 900,
+    "groups": 120,
+    "balanced_accuracy": 0.9433,
+    "labels": [
+      0,
+      1
+    ],
+    "confusion_matrix": [
+      [
+        432,
+        18
+      ],
+      [
+        33,
+        417
+      ]
+    ]
+  },
+  "skin": {
+    "rows": 366,
+    "groups": 366,
+    "balanced_accuracy": 0.9823,
+    "labels": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "confusion_matrix": [
+      [
+        112,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        57,
+        0,
+        4,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        72,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        47,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        52,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        20
+      ]
+    ]
+  },
+  "heart": {
+    "rows": 303,
+    "groups": 303,
+    "balanced_accuracy": 0.8231,
+    "labels": [
+      0,
+      1
+    ],
+    "confusion_matrix": [
+      [
+        139,
+        25
+      ],
+      [
+        28,
+        111
+      ]
+    ]
+  },
+  "retina": {
+    "rows": 1151,
+    "groups": 1146,
+    "balanced_accuracy": 0.6921,
+    "labels": [
+      0,
+      1
+    ],
+    "confusion_matrix": [
+      [
+        394,
+        146
+      ],
+      [
+        211,
+        400
+      ]
+    ]
+  },
+  "diabetes": {
+    "rows": 520,
+    "groups": 251,
+    "balanced_accuracy": 0.88,
+    "labels": [
+      0,
+      1
+    ],
+    "confusion_matrix": [
+      [
+        167,
+        33
+      ],
+      [
+        24,
+        296
+      ]
+    ]
+  },
+  "appointments": {
+    "rows": 900,
+    "groups": 505,
+    "balanced_accuracy": 0.6548,
+    "labels": [
+      0,
+      1
+    ],
+    "confusion_matrix": [
+      [
+        490,
+        180
+      ],
+      [
+        97,
+        133
+      ]
+    ]
+  }
+}
