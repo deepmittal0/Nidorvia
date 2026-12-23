@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Nidorvia — Medical Research Atlas</title><meta name="theme-color" content="#070e11">
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="site.css"><script src="site.js" defer></script></head>
+<body>
+<canvas aria-hidden="true"></canvas>
+<header><button id="home"><img src="mark.svg" alt="">NIDORVIA</button><nav><button id="work">Work</button><span></span><button id="about">About</button></nav></header>
+<main>
+<button id="entry"><img src="mark.svg" alt=""><strong>Nidorvia</strong><small>Enter research atlas ↓</small></button>
+<section hidden id="atlas"><div id="deck"></div>
+<aside><p>What are you looking for?</p><div id="tabs"></div>
+<form><input aria-label="Search the research atlas" placeholder="Ask me anything…" maxlength="100" required><button aria-label="Search">↗</button></form><output aria-live="polite"></output>
+</aside><div id="controls"><button id="prev" aria-label="Previous section">←</button><span id="count"></span><button id="next" aria-label="Next section">→</button></div></section>
+</main>
+<dialog><article></article><button id="close">← Close</button></dialog>
+<button id="pause" aria-label="Pause motion">Ⅱ</button>
+</body></html>

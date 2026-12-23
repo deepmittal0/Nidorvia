@@ -98,3 +98,11 @@ For optional 3D CT, install TotalSegmentator in a separate environment and run `
 - **outputs/** contains measured JSON results and trained model arrays.
 - **data/** and **examples/** contain attributed research tables and demonstration inputs.
 - **upstream/** holds selected reference files. These may have legacy dependencies or missing sibling modules. Do not run them as part of setup.
+
+## Nidorvia research atlas
+
+The public-facing site lives in [web](web/). Run `python -m http.server 8080 --directory web` and visit http://localhost:8080. For Cloudflare Pages, deploy only the contents of web with no build command. The local API, model files and patient-level tables stay outside that directory.
+
+Enter with a click, swipe or scroll. Rotate with the arrow keys and open a card for its film, results and credits. Search matches keywords locally. About describes the research scope. The pause control also stops the decorative animation.
+
+The five silent loops show a RetinaMNIST image, an MIT-BIH trace, simulated cells, rounded no-show prevalence and a PneumoniaMNIST image. See [attribution](docs/DATA.md). Film credits appear with each result. The atlas presents saved metrics from outputs and does not run clinical inference. The lettermark, particle field and spine illustration were created for Nidorvia.
