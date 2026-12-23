@@ -85,18 +85,18 @@ function size(){
  canvas.width=width*dpr;canvas.height=height*dpr;ctx.scale(dpr,dpr)
 }
 size();addEventListener('resize',size)
-const dust=Array.from({length:2450},()=>[Math.random(),Math.random(),Math.random(),Math.random()])
+const dust=Array.from({length:1650},()=>[Math.random(),Math.random(),Math.random(),Math.random()])
 function frame(now){
  requestAnimationFrame(frame)
  if(now-last<16||modal.open)return
- const dt=Math.min(55,now-last);last=now
+ const dt=Math.min(300,now-last);last=now
  if(!paused)t+=dt*.001
  const k=paused?1:1-Math.exp(-dt/150)
  zoom+=(+inside-zoom)*k
  pos+=((index-pos+52.5)%5-2.5)*k
  const W=width,H=height,L=Math.min(W*.52,H*.42),mid=W/2+(paused?0:mx*19),burst=4*zoom*(1-zoom)
  ctx.clearRect(0,0,W,H)
- ctx.globalCompositeOperation='lighter'
+ ctx.globalCompositeOperation="source-over"
  function light(x,y,r,color){
   const g=ctx.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,color);g.addColorStop(1,'transparent');ctx.fillStyle=g;ctx.fillRect(x-r,y-r,r*2,r*2)
  }
@@ -125,7 +125,7 @@ function frame(now){
    }
   }
  }
- ctx.globalCompositeOperation='lighter'
+ ctx.globalCompositeOperation="source-over"
  const palette=zoom>.6?['#657fff','#ff6688','#78ddff','#ef8aff']:['#fb2825','#f34c32','#ff8c27','#ffd199']
  for(const [a,b,c,d] of dust){
   const y=(a+t*(.012+.035*d))%1,h=1-y,phase=14*b+t*.32+y*6
@@ -134,7 +134,7 @@ function frame(now){
   ctx.globalAlpha=(.06+.68*c*c*c)*(zoom||h**1.8)*(.58+.42*Math.sin(t*1.7+b*420))
   ctx.fillStyle=palette[Math.floor(d*4)]
   const r=(.5+2.7*c**6)*(1+burst*3)
-  ctx.beginPath();ctx.arc(x,h*H,r,0,7);ctx.fill()
+  ctx.fillRect(x,h*H,r*1.65,r*1.65)
  }
  ctx.globalAlpha=1;ctx.globalCompositeOperation='source-over'
  if(!inside)return
