@@ -1,10 +1,30 @@
 # Nidorvia
 
+**[Explore the live 3D medical research atlas →](https://nidorvia.vercel.app/)** · [GitHub repository](https://github.com/deepmittal0/Nidorvia)
+
 A local research console for medical imaging, physiological signals, laboratory results and appointment analytics. Includes trained baselines, reproducible evaluations, a FastAPI server and a standalone results viewer.
 
 **Research only.** Several models perform poorly. Outputs are uncalibrated and may be wrong even when a score is near 1. Never use this software for diagnosis, emergency decisions, treatment, forensic conclusions or restricting access to care.
 
-![Nidorvia results console](docs/console.png)
+## Project gallery
+
+[![Nidorvia results console](docs/console.png)](https://nidorvia.vercel.app/)
+
+*Local research console with saved evaluations. The [live atlas](https://nidorvia.vercel.app/) is a separate interactive presentation of the research.*
+
+| Medical imaging | Heart, breathing & voice |
+|:---:|:---:|
+| ![Retinal imaging visualization](web/0.jpg) | ![ECG signal visualization](web/1.jpg) |
+| Retinal imaging, MRI, skin lesions and chest X-rays | ECG, respiratory audio and speech experiments |
+| **Lab & pathology** | **Patient care & health analytics** |
+| ![Illustrative red blood cells](web/2.jpg) | ![Aggregate appointment visualization](web/3.jpg) |
+| Experimental cell classification and lab range checks | Historical scheduling and no-show analytics |
+
+### Medical AI tools & datasets
+
+![Chest X-ray research illustration](web/4.jpg)
+
+pydicom, MONAI, MedMNIST and reproducible research workflows. Gallery images are atlas artwork, not live diagnostic outputs. See [data, image credits and attribution](docs/DATA.md) and [source coverage](docs/COVERAGE.md).
 
 ## Start here
 
